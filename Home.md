@@ -1,0 +1,1 @@
+![Kiosk Home v2](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/kiosk_home_2022_2.PNG)
