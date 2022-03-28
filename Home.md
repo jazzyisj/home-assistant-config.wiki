@@ -1,4 +1,4 @@
-![Kiosk Home](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/kiosk_home_2022_3.PNG)
+![Kiosk Home](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/kiosk_home_2022_2.PNG)
 ![Kiosk Alarm](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/kiosk_alarm_2022_3.PNG)
 ![Kiosk Climate](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/kiosk_climate_2022_3.PNG)
 ![Kiosk Garage](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/kiosk_garage_2022_3.PNG)
