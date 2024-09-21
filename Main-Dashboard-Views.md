@@ -8,6 +8,8 @@
 ![Climate](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_climate.png)
 ## Garage View
 ![Garage](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_garage.png)
+## Schedule View
+![Presence](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_schedule.png)
 ## Media View
 ![Presence](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_media.png)
 ## Weather View
