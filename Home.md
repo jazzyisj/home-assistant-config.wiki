@@ -1,1 +1,1 @@
-Welcome to the home-assistant-config wiki!
+![Home](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_home.png)
