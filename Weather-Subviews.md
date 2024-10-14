@@ -6,3 +6,6 @@
 
 # Wind Conditions
 ![Media](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/wind_conditions.png)
+
+# Atmospheric Conditions
+![Media](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/atmospheric_conditions.png)
