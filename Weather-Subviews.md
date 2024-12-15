@@ -18,3 +18,12 @@
 
 # Lightning
 [<img src="https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/lightning.png" alt="Home">](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/lightning.png)
+
+# Asthma Index
+[<img src="https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/asthma_index.png" alt="Home">](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/asthma_index.png)
+
+# Flu Index
+[<img src="https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/flu_index.png" alt="Home">](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/flu_index.png)
+
+# Weatherflow
+[<img src="https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/weatherflow.png" alt="Home">](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/weatherflow.png)
