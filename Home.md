@@ -1,6 +1,7 @@
 # Main Dashboard Views
 ## Home View
 ![Home](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_home.png)
+![Home](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_home2.png)
 ## Alarm View
 ![Alarm](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_alarm.png)
 ## Lighting View
