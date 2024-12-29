@@ -15,7 +15,3 @@
 ![Presence](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_media.png)
 ## Weather View
 ![Weather](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_weather.png)
-### Weather Subviews
-* [Outdoor Temperature](https://github.com/jazzyisj/home-assistant-config/wiki/Weather-Subviews#outdoor-temperature)
-* [Precipitation](https://github.com/jazzyisj/home-assistant-config/wiki/Weather-Subviews#precipitation)
-* [Wind Conditions](https://github.com/jazzyisj/home-assistant-config/wiki/Weather-Subviews#wind-conditions)
