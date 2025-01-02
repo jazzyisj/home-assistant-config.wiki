@@ -11,7 +11,7 @@
 ## Garage View
 ![Garage](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_garage.png)
 ## Schedule View
-![Schedule](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_presence.png)
+![Schedule](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_schedule.png)
 ## Media View
 ![Presence](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/browser_media.png)
 ## Weather View
