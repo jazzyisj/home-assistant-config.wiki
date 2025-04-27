@@ -26,4 +26,4 @@
 [<img src="https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/flu_index.png" alt="Home">](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/flu_index.png)
 
 # Weatherflow
-[<img src="https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/weatherlow.png" alt="Home">](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/weatherlow.png)
+[<img src="https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/weatherflow.png" alt="Home">](https://github.com/jazzyisj/home-assistant-config/blob/master/www/screenshots/weatherlow.png)
